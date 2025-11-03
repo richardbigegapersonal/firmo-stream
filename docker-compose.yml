@@ -2,7 +2,7 @@ version: "3.8"
 services:
   firmo:
     build: .
-    image: ghcr.io/richardbigegapersonal/firmo-stream:latest  
+    image: ghcr.io/OWNER/firmo-stream:latest  
     container_name: firmo-stream
     ports:
       - "8080:8080"
