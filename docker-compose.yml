@@ -1,0 +1,15 @@
+version: "3.8"
+services:
+  firmo:
+    build: .
+    image: ghcr.io/OWNER/firmo-stream:latest  # replace OWNER with your GitHub username/org
+    container_name: firmo-stream
+    ports:
+      - "8080:8080"
+    environment:
+      - MIN_MS=5
+      - MAX_MS=50
+      - DATA_DIR=/data
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
